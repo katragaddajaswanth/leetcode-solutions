@@ -149,6 +149,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1816-truncate-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1816-truncate-sentence) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1859-sorting-the-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 | [1980-find-unique-binary-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -194,6 +195,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 ## Sorting
 |  |
 | ------- |
+| [1859-sorting-the-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2418-sort-the-people](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2418-sort-the-people) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -298,4 +300,8 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
