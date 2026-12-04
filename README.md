@@ -161,6 +161,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2129-capitalize-the-title](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2129-capitalize-the-title) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2325-decode-the-message](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2325-decode-the-message) |
