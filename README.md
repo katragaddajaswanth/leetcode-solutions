@@ -168,6 +168,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1844-replace-all-digits-with-characters](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1957-delete-characters-to-make-fancy-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [1980-find-unique-binary-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
