@@ -193,6 +193,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3498-reverse-degree-of-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
+| [3798-largest-even-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3798-largest-even-number) |
 | [3894-traffic-signal-color](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
