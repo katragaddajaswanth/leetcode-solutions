@@ -67,6 +67,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2109-adding-spaces-to-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2109-adding-spaces-to-a-string) |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
@@ -178,6 +179,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2109-adding-spaces-to-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2109-adding-spaces-to-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2129-capitalize-the-title](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2129-capitalize-the-title) |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2325-decode-the-message](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2325-decode-the-message) |
