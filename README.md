@@ -29,6 +29,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2256-minimum-average-difference](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -187,6 +188,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2129-capitalize-the-title](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2129-capitalize-the-title) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2138-divide-a-string-into-groups-of-size-k) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2325-decode-the-message](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2325-decode-the-message) |
@@ -354,4 +356,8 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
