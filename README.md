@@ -138,6 +138,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1980-find-unique-binary-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1980-find-unique-binary-string) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+| [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2325-decode-the-message](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2325-decode-the-message) |
 | [2351-first-letter-to-appear-twice](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2418-sort-the-people](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2418-sort-the-people) |
@@ -197,6 +198,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2185-counting-words-with-a-given-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2325-decode-the-message](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2325-decode-the-message) |
 | [2351-first-letter-to-appear-twice](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -337,6 +339,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 ## Enumeration
 |  |
 | ------- |
+| [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2843-count-symmetric-integers](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2843-count-symmetric-integers) |
 | [2928-distribute-candies-among-children-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
