@@ -215,6 +215,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3794-reverse-string-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
 | [3798-largest-even-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3798-largest-even-number) |
 | [3894-traffic-signal-color](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+| [3931-check-adjacent-digit-differences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3931-check-adjacent-digit-differences) |
 ## Geometry
 |  |
 | ------- |
