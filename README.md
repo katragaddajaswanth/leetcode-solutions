@@ -263,6 +263,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -402,4 +403,8 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
