@@ -7,6 +7,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0704-binary-search) |
@@ -263,6 +264,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 ## Binary Search
 |  |
 | ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0278-first-bad-version](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
