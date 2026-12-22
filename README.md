@@ -183,6 +183,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0438-find-all-anagrams-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0647-palindromic-substrings](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [0796-rotate-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0796-rotate-string) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1528-shuffle-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1528-shuffle-string) |
@@ -410,6 +411,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 ## String Matching
 |  |
 | ------- |
+| [0796-rotate-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Interactive
 |  |
