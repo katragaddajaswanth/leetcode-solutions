@@ -184,6 +184,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0647-palindromic-substrings](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0796-rotate-string) |
+| [0824-goat-latin](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0824-goat-latin) |
 | [0917-reverse-only-letters](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0917-reverse-only-letters) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1451-rearrange-words-in-a-sentence) |
