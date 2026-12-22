@@ -12,6 +12,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0643-maximum-average-subarray-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0704-binary-search) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -141,6 +142,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0438-find-all-anagrams-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -252,6 +254,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [0647-palindromic-substrings](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -268,6 +271,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0278-first-bad-version](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0704-binary-search) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1539-kth-missing-positive-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
@@ -280,6 +284,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | ------- |
 | [0049-group-anagrams](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1451-rearrange-words-in-a-sentence) |
