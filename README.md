@@ -168,6 +168,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2965-find-missing-and-repeated-values](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3527-find-the-most-common-response](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3527-find-the-most-common-response) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3941-password-strength](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3941-password-strength) |
 ## Counting
 |  |
 | ------- |
@@ -253,6 +254,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3931-check-adjacent-digit-differences) |
+| [3941-password-strength](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3941-password-strength) |
 ## Geometry
 |  |
 | ------- |
