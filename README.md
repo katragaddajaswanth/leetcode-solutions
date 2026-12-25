@@ -94,6 +94,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3271-hash-divided-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3701-compute-alternating-sum) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
@@ -249,6 +250,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
 | [3798-largest-even-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3798-largest-even-number) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3931-check-adjacent-digit-differences) |
 ## Geometry
@@ -282,6 +284,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2396-strictly-palindromic-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3794-reverse-string-prefix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
