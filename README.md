@@ -16,6 +16,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1436-destination-city](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1436-destination-city) |
 | [1470-shuffle-the-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
@@ -145,6 +146,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1436-destination-city](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -194,6 +196,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0824-goat-latin](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0824-goat-latin) |
 | [0917-reverse-only-letters](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0917-reverse-only-letters) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
+| [1436-destination-city](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1436-destination-city) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1528-shuffle-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
