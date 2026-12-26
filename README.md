@@ -10,6 +10,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0648-replace-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0648-replace-words) |
 | [0704-binary-search](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0704-binary-search) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -144,6 +145,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0049-group-anagrams](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0648-replace-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0648-replace-words) |
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -193,6 +195,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0205-isomorphic-strings](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0647-palindromic-substrings](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [0648-replace-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0648-replace-words) |
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0796-rotate-string) |
 | [0824-goat-latin](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0824-goat-latin) |
@@ -329,6 +332,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0386-lexicographical-numbers) |
+| [0648-replace-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0648-replace-words) |
 ## Backtracking
 |  |
 | ------- |
