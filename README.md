@@ -74,6 +74,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3701-compute-alternating-sum](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3701-compute-alternating-sum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -96,6 +97,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3498-reverse-degree-of-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3701-compute-alternating-sum) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
@@ -170,6 +172,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2965-find-missing-and-repeated-values](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3527-find-the-most-common-response](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3527-find-the-most-common-response) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3842-toggle-light-bulbs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3941-password-strength](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3941-password-strength) |
 ## Counting
 |  |
@@ -324,6 +327,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2785-sort-vowels-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3467-transform-array-by-parity](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
