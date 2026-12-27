@@ -90,6 +90,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2161-partition-array-according-to-given-pivot](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2553-separate-the-digits-in-an-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2553-separate-the-digits-in-an-array) |
+| [2810-faulty-keyboard](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2810-faulty-keyboard) |
 | [3100-water-bottles-ii](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3100-water-bottles-ii) |
 | [3174-clear-digits](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3174-clear-digits) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
@@ -249,6 +250,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [2785-sort-vowels-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 | [2788-split-strings-by-separator](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2788-split-strings-by-separator) |
+| [2810-faulty-keyboard](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2810-faulty-keyboard) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2864-maximum-odd-binary-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2864-maximum-odd-binary-number) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3120-count-the-number-of-special-characters-i) |
