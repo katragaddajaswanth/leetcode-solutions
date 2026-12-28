@@ -247,6 +247,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2351-first-letter-to-appear-twice](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2418-sort-the-people](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2418-sort-the-people) |
+| [2490-circular-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2490-circular-sentence) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2678-number-of-senior-citizens](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2678-number-of-senior-citizens) |
