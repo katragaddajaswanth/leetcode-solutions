@@ -73,6 +73,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3467-transform-array-by-parity](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 | [3527-find-the-most-common-response](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3527-find-the-most-common-response) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3663-find-the-least-frequent-digit](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3663-find-the-least-frequent-digit) |
 | [3701-compute-alternating-sum](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3701-compute-alternating-sum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -131,6 +132,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3280-convert-date-to-binary](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3280-convert-date-to-binary) |
 | [3516-find-closest-person](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3516-find-closest-person) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3663-find-the-least-frequent-digit](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3663-find-the-least-frequent-digit) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -176,6 +178,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3527-find-the-most-common-response](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3527-find-the-most-common-response) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3663-find-the-least-frequent-digit](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3663-find-the-least-frequent-digit) |
 | [3842-toggle-light-bulbs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3941-password-strength](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3941-password-strength) |
 ## Counting
@@ -194,6 +197,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [3527-find-the-most-common-response](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3527-find-the-most-common-response) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3663-find-the-least-frequent-digit](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3663-find-the-least-frequent-digit) |
 ## String
 |  |
 | ------- |
