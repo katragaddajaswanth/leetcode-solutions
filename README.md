@@ -157,6 +157,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1436-destination-city](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
@@ -188,6 +189,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 ## Counting
 |  |
 | ------- |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1748-sum-of-unique-elements](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
@@ -220,6 +222,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0824-goat-latin](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0824-goat-latin) |
 | [0917-reverse-only-letters](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1436-destination-city](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1436-destination-city) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1451-rearrange-words-in-a-sentence) |
