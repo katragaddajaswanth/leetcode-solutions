@@ -69,6 +69,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2965-find-missing-and-repeated-values](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3285-find-indices-of-stable-mountains](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3285-find-indices-of-stable-mountains) |
@@ -184,6 +185,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2965-find-missing-and-repeated-values](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3527-find-the-most-common-response](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3527-find-the-most-common-response) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -208,6 +210,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3467-transform-array-by-parity](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 | [3527-find-the-most-common-response](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3527-find-the-most-common-response) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
