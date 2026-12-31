@@ -175,6 +175,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2103-rings-and-rods](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2103-rings-and-rods) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2325-decode-the-message](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2325-decode-the-message) |
 | [2351-first-letter-to-appear-twice](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
@@ -261,6 +262,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2103-rings-and-rods](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2103-rings-and-rods) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2109-adding-spaces-to-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
