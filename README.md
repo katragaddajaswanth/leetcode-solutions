@@ -471,6 +471,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Counting Sort
 |  |
