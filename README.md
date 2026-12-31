@@ -23,6 +23,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1528-shuffle-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1528-shuffle-string) |
 | [1539-kth-missing-positive-number](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
+| [1630-arithmetic-subarrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1630-arithmetic-subarrays) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
@@ -163,6 +164,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1436-destination-city](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
+| [1630-arithmetic-subarrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1630-arithmetic-subarrays) |
 | [1748-sum-of-unique-elements](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -354,6 +356,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1451-rearrange-words-in-a-sentence) |
+| [1630-arithmetic-subarrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1630-arithmetic-subarrays) |
 | [1859-sorting-the-sentence](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
