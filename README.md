@@ -12,6 +12,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0643-maximum-average-subarray-i](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0648-replace-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0648-replace-words) |
 | [0704-binary-search](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0704-binary-search) |
+| [0804-unique-morse-code-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0804-unique-morse-code-words) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -162,6 +163,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0438-find-all-anagrams-in-a-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0648-replace-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0648-replace-words) |
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [0804-unique-morse-code-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0804-unique-morse-code-words) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
@@ -238,6 +240,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [0648-replace-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0648-replace-words) |
 | [0791-custom-sort-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0796-rotate-string) |
+| [0804-unique-morse-code-words](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0804-unique-morse-code-words) |
 | [0824-goat-latin](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0824-goat-latin) |
 | [0917-reverse-only-letters](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
