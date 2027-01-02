@@ -17,6 +17,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1436-destination-city](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1436-destination-city) |
 | [1470-shuffle-the-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1470-shuffle-the-array) |
@@ -168,6 +169,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1436-destination-city](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1630-arithmetic-subarrays](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1630-arithmetic-subarrays) |
@@ -211,6 +213,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1748-sum-of-unique-elements](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
