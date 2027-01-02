@@ -393,6 +393,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0386-lexicographical-numbers) |
+| [0538-convert-bst-to-greater-tree](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0538-convert-bst-to-greater-tree) |
 ## Trie
 |  |
 | ------- |
@@ -521,8 +522,14 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0538-convert-bst-to-greater-tree](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0538-convert-bst-to-greater-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0538-convert-bst-to-greater-tree](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0538-convert-bst-to-greater-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0538-convert-bst-to-greater-tree](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0538-convert-bst-to-greater-tree) |
 <!---LeetCode Topics End-->
