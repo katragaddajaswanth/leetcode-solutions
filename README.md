@@ -356,6 +356,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0222-count-complete-tree-nodes](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0278-first-bad-version](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0704-binary-search) |
@@ -406,6 +407,7 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 ## Bit Manipulation
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
 | [2032-two-out-of-three](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2032-two-out-of-three) |
 | [2351-first-letter-to-appear-twice](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -515,4 +517,12 @@ My LeetCode solutions and DSA practice, organized by topic with a focus on clean
 | ------- |
 | [0278-first-bad-version](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
+## Tree
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
+## Binary Tree
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/jaswanthkatragadda/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
 <!---LeetCode Topics End-->
